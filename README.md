@@ -6,7 +6,7 @@
 My name is Slade! In my free time, I develop websites, design things for operating systems (how they work, interact with users, etc.), and all sorts of other things. Here on GitHub, I mostly work on web-related stuff, but sometimes dabble in other things. 
 
 You can find me online at:
-  - Links: [sladew.org](https://sladew.org)
+  - Links: [links.sladewatkins.com](https://links.sladewatkins.com)
   - Mastodon: [@sladew@sackettalum.net](https://mastodon.sackettalum.net/@sladew) (yes, without the subdomain, unlike what the sidebar on my profile says)
   - Bluesky [@sladew.sackettalum.net](https://bsky.app/profile/sladew.sackettalum.net)
   - Instagram: [@sladewatkins](https://www.instagram.com/sladewatkins/)
